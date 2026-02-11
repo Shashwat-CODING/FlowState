@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">NoScroll uses this service to block distracting short-form content and ads.</string>
+    <string name="app_name">FlowState</string>
+</resources>
